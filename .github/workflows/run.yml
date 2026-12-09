@@ -207,10 +207,13 @@ jobs:
           echo "openai.com" >> ./data-lite/openai
           go run ./ --datapath=./data-lite --outputname geosite-lite.dat
 
-      - name: Get geoip.dat relative files
+      - name: Get and extend geoip.dat
         run: |
           wget -O geoip-lite.dat https://github.com/xishang0128/geoip/raw/release/geoip.dat
-          wget https://github.com/Loyalsoldier/geoip/raw/release/geoip.dat
+          wget -O geoip-base.dat https://github.com/Loyalsoldier/geoip/raw/release/geoip.dat
+          curl -fsSL https://raw.githubusercontent.com/weandy/ip-ranges-hub/refs/heads/main/lists/akamai.txt -o akamai.txt
+          go install -v github.com/Loyalsoldier/geoip@latest
+          geoip convert -c ./resources/geoip-akamai.json
 
       - name: Build db and metadb file
         env:

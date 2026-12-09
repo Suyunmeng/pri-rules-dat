@@ -21,11 +21,12 @@ mihomo：[meta branch](https://github.com/Suyunmeng/pri-rules-dat/tree/meta)
 
 sing-box: [sing branch](https://github.com/Suyunmeng/pri-rules-dat/tree/sing)
 
-## **country.mmdb,geoip.dat,geoip.db 内容**
+## **geoip.dat,geoip.db 内容**
 
 同 [Loyalsoldier/v2ray-rules-dat](https://github.com/Loyalsoldier/v2ray-rules-dat)
 
 - 新增类别（方便有特殊需求的用户使用）：
+  - `geoip:akamai`
   - `geoip:cloudflare`
   - `geoip:cloudfront`
   - `geoip:facebook`

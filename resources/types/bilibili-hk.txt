@@ -1,5 +1,6 @@
 full:www.bilibili.com
 full:api.bilibili.com
+full:api.live.bilibili.com
 full:bangumi.bilibili.com
 domain:biliapi.net
 domain:biliapi.com
